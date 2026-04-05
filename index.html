@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Saddam | Portfolio</title>
+        <!-- Tailwind CSS -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <!-- Google Fonts -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap"
+            rel="stylesheet">
+        <!-- Font Awesome Icons -->
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    </head>
+
+    <body
+        class="bg-[#2D2E37] text-white font-['Inter'] snap-y snap-mandatory h-screen overflow-y-scroll overflow-x-hidden selection:bg-yellow-500 selection:text-black [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
+
+        <!-- NAVIGATION -->
+        <nav
+            class="fixed top-0 w-full z-50 flex items-center justify-between px-8 md:px-24 py-8 bg-[#2D2E37]/80 backdrop-blur-sm">
+            <div
+                class="text-3xl font-bold text-[#EAB308] cursor-pointer hover:scale-110 transition-transform">
+                <img src="https://img.icons8.com/color/48/domain.png"
+                    class="w-10 h-10 inline-block" alt="logo">
+            </div>
+            <ul
+                class="hidden md:flex space-x-12 text-sm font-light text-gray-300">
+                <li
+                    class="hover:text-[#EAB308] cursor-pointer transition-colors duration-300 relative group">About
+                    <span
+                        class="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#EAB308] transition-all group-hover:w-full"></span>
+                </li>
+                <li
+                    class="hover:text-[#EAB308] cursor-pointer transition-colors duration-300 relative group">Portfolio
+                    <span
+                        class="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#EAB308] transition-all group-hover:w-full"></span>
+                </li>
+                <li
+                    class="hover:text-[#EAB308] cursor-pointer transition-colors duration-300 relative group">Contact
+                    <span
+                        class="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#EAB308] transition-all group-hover:w-full"></span>
+                </li>
+            </ul>
+            <div class="relative group">
+                <input type="text" placeholder="Search"
+                    class="bg-[#3A3B45] text-xs rounded-full py-2 px-4 pr-10 outline-none w-40 focus:w-56 transition-all border border-transparent focus:border-[#EAB308]">
+                <i
+                    class="fa-solid fa-magnifying-glass absolute right-4 top-2.5 text-xs text-gray-400 group-focus-within:text-[#EAB308] transition-colors"></i>
+            </div>
+        </nav>
+
+        <!-- SECTION 1: HERO -->
+        <section id="home"
+            class="snap-start h-screen w-full flex items-center justify-center px-8 md:px-24">
+            <div
+                class="max-w-7xl mx-auto w-full flex flex-col md:flex-row items-center justify-between">
+                <div class="z-10 text-center md:text-left">
+                    <p class="text-2xl font-light mb-2">I'M <span
+                            class="text-5xl md:text-8xl font-bold text-[#EAB308] font-['Playfair_Display'] block md:inline ml-2 uppercase">Saddam</span></p>
+                    <p
+                        class="text-xl md:text-2xl text-gray-400 font-light mb-8">Python
+                        Full Stack Developer</p>
+                    <button
+                        class="group relative px-8 py-3 font-semibold text-[#EAB308] border-2 border-[#EAB308] rounded-md overflow-hidden transition-all duration-300 hover:text-black">
+                        <span
+                            class="absolute inset-0 w-0 bg-[#EAB308] transition-all duration-300 ease-out group-hover:w-full"></span>
+                        <span class="relative">Contact Me</span>
+                    </button>
+                </div>
+
+                <div class="relative mt-12 md:mt-0">
+                    <img src="images/image.png" alt="SADDAM"
+                        class="w-full max-w-lg grayscale hover:grayscale-0 transition-all duration-700 hover:scale-105">
+
+                    <!-- Floating Social Icons (Facebook, Linkedin, Github Only) -->
+                    <div
+                        class="absolute bottom-10 -right-12 hidden md:flex flex-col items-center space-y-6">
+                        <div class="w-0.5 h-20 bg-[#EAB308]/50"></div>
+                        <a href="#"
+                            class="text-gray-400 hover:text-[#EAB308] hover:-translate-y-1 transition-all text-xl"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"
+                            class="text-gray-400 hover:text-[#EAB308] hover:-translate-y-1 transition-all text-xl"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class="text-gray-400 hover:text-[#EAB308] hover:-translate-y-1 transition-all text-xl"><i
+                                class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: ABOUT -->
+        <section id="about"
+            class="snap-start h-screen w-full flex items-center justify-center px-8 md:px-24 bg-[#262730]">
+            <div class="max-w-4xl mx-auto">
+                <h2
+                    class="text-6xl font-bold mb-12 font-['Playfair_Display']">About</h2>
+                <div class="flex items-start">
+                    <div
+                        class="w-16 h-1 bg-[#EAB308] mt-4 mr-8 rounded-full flex-shrink-0"></div>
+                    <p class="text-gray-300 leading-relaxed text-xl font-light">
+                        I am a highly skilled developer with a focus on Python
+                        and full-stack architecture. Lorem ipsum dolor sit amet,
+                        consectetur adipiscing elit. <span
+                            class="text-[#EAB308] font-medium italic">I am
+                            trustworthy, creative, and an effective
+                            communicator.</span> I fondly anticipate working in
+                        a challenging yet rewarding organization to attain its
+                        visions for personal growth.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: SKILLS -->
+        <section id="skills"
+            class="snap-start h-screen w-full flex flex-col items-center justify-center px-8">
+            <h2
+                class="text-5xl font-bold mb-16 font-['Playfair_Display'] text-center">My
+                Skills</h2>
+            <div
+                class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-5xl mx-auto">
+
+                <!-- Python Card (ACTIVE) -->
+                <div
+                    class="bg-[#EAB308] p-10 rounded-2xl flex flex-col items-center text-black shadow-xl shadow-yellow-500/20 hover:scale-110 transition-all cursor-default group">
+                    <img
+                        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                        class="w-12 h-12 mb-4 group-hover:rotate-12 transition-transform" />
+                    <span
+                        class="text-sm font-bold uppercase tracking-widest">Python</span>
+                </div>
+
+                <div
+                    class="bg-[#3A3B45] p-10 rounded-2xl flex flex-col items-center hover:bg-[#454652] hover:scale-105 transition-all cursor-default group">
+                    <img
+                        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"
+                        class="w-12 h-12 mb-4 group-hover:rotate-12 transition-transform" />
+                    <span class="text-sm">Flutter</span>
+                </div>
+
+                <!-- Ubuntu Card (COLOURFUL VERSION) -->
+                <div
+                    class="bg-[#3A3B45] p-10 rounded-2xl flex flex-col items-center hover:bg-[#454652] hover:scale-105 transition-all cursor-default group">
+                    <img
+                        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg"
+                        class="w-12 h-12 mb-4 group-hover:rotate-12 transition-transform" />
+                    <span class="text-sm">Ubuntu</span>
+                </div>
+
+                <div
+                    class="bg-[#3A3B45] p-10 rounded-2xl flex flex-col items-center hover:bg-[#454652] hover:scale-105 transition-all cursor-default group">
+                    <img
+                        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+                        class="w-12 h-12 mb-4 group-hover:rotate-12 transition-transform" />
+                    <span class="text-sm">Git Source</span>
+                </div>
+
+                <div
+                    class="bg-[#3A3B45] p-10 rounded-2xl flex flex-col items-center hover:bg-[#454652] hover:scale-105 transition-all cursor-default group">
+                    <div
+                        class="w-12 h-12 mb-4 flex items-center justify-center text-blue-400 font-bold text-3xl group-hover:scale-110 transition-transform">E</div>
+                    <span class="text-sm">ERPNext</span>
+                </div>
+
+                <div
+                    class="bg-[#3A3B45] p-10 rounded-2xl flex flex-col items-center hover:bg-[#454652] hover:scale-105 transition-all cursor-default group">
+                    <img
+                        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
+                        class="w-12 h-12 mb-4 group-hover:rotate-12 transition-transform" />
+                    <span class="text-sm">MongoDB</span>
+                </div>
+
+                <div
+                    class="bg-[#3A3B45] p-10 rounded-2xl flex flex-col items-center hover:bg-[#454652] hover:scale-105 transition-all cursor-default group">
+                    <div
+                        class="flex space-x-1 mb-4 group-hover:scale-110 transition-transform">
+                        <img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                            class="w-6 h-6" />
+                        <img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                            class="w-6 h-6" />
+                    </div>
+                    <span class="text-sm">Html & CSS</span>
+                </div>
+
+                <div
+                    class="bg-[#3A3B45] p-10 rounded-2xl flex flex-col items-center hover:bg-[#454652] hover:scale-105 transition-all cursor-default group">
+                    <img
+                        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                        class="w-12 h-12 mb-4 group-hover:rotate-12 transition-transform" />
+                    <span class="text-sm">JavaScript</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: PORTFOLIO -->
+        <section id="portfolio"
+            class="snap-start h-screen w-full flex flex-col items-center justify-center px-8 bg-[#262730]">
+            <h2
+                class="text-5xl font-bold mb-12 font-['Playfair_Display']">Portfolio</h2>
+            <div
+                class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto mb-12">
+                <div
+                    class="group relative aspect-square overflow-hidden rounded-xl">
+                    <img
+                        src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=500"
+                        class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/80 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500">
+                        <h3
+                            class="text-2xl font-bold mb-2 text-[#EAB308]">Amazon
+                            Scraper</h3>
+                        <button
+                            class="bg-[#EAB308] hover:bg-yellow-400 text-black px-6 py-2 rounded-full text-xs font-bold transition-colors uppercase tracking-wider">See
+                            More →</button>
+                    </div>
+                </div>
+                <div
+                    class="aspect-square overflow-hidden rounded-xl bg-gray-800 border border-gray-700">
+                    <img
+                        src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=500"
+                        class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 hover:scale-105">
+                </div>
+                <div
+                    class="aspect-square overflow-hidden rounded-xl bg-gray-800 border border-gray-700">
+                    <img
+                        src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=500"
+                        class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 hover:scale-105">
+                </div>
+            </div>
+            <button
+                class="bg-[#EAB308]/90 hover:bg-[#EAB308] text-black font-bold py-3 px-12 rounded transition-all transform hover:-translate-y-1 uppercase tracking-widest shadow-lg">View
+                More</button>
+        </section>
+
+        <!-- SECTION 5: EXPERIENCE -->
+        <section id="experience"
+            class="snap-start h-screen w-full flex flex-col items-center justify-center px-8 md:px-24">
+            <div class="max-w-4xl mx-auto">
+                <h2
+                    class="text-5xl font-bold mb-20 font-['Playfair_Display']">Experience</h2>
+                <div
+                    class="border-l-2 border-gray-600 ml-16 space-y-16 relative">
+                    <div class="relative pl-12">
+                        <span
+                            class="absolute -left-[100px] top-0 bg-[#3A3B45] px-3 py-1 rounded text-xs text-gray-300">2021</span>
+                        <div
+                            class="absolute -left-[57px] top-2 w-4 h-4 bg-[#EAB308] rounded-full shadow-[0_0_15px_#EAB308]"></div>
+                        <h3 class="text-2xl font-bold">Senior Python
+                            Developer</h3>
+                        <p class="text-[#EAB308] italic mb-4">Scottech,
+                            Toledo</p>
+                        <p
+                            class="text-gray-400 text-sm max-w-2xl font-light leading-relaxed">Lorem
+                            ipsum dolor sit amet, consectetur adipiscing elit.
+                            Etiam eu turpis molestie, dictum est a, mattis
+                            tellus.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: TESTIMONIAL -->
+        <section id="testimonial"
+            class="snap-start h-screen w-full flex items-center justify-center px-8 md:px-24 bg-[#262730]">
+            <div
+                class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-20">
+                <div class="flex-1">
+                    <h2
+                        class="text-5xl font-bold mb-10 font-['Playfair_Display']">Testimonial</h2>
+                    <div class="flex items-start">
+                        <div
+                            class="w-12 h-0.5 bg-[#EAB308] mt-4 mr-6 flex-shrink-0"></div>
+                        <div>
+                            <p
+                                class="text-2xl font-light italic text-gray-300 leading-relaxed mb-8">
+                                "The <span class="text-[#EAB308]">design
+                                    quality</span>, flexibility, and support are
+                                all absolutely <span
+                                    class="text-[#EAB308]">excellent</span>. The
+                                delivery will be perfect."
+                            </p>
+                            <p class="text-xl font-bold">Saddam Khan</p>
+                            <p
+                                class="text-[#EAB308]/60 text-sm italic tracking-widest uppercase">—
+                                CEO, Omisoft</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <div
+                        class="absolute -bottom-6 -left-6 w-full h-full bg-[#EAB308] rounded-[40px] z-0 group-hover:translate-x-2 group-hover:-translate-y-4 transition-transform duration-500"></div>
+                    <img src="Images/image.png" alt="Testimonial"
+                        class="relative z-10 w-80 h-[400px] object-cover rounded-[40px] grayscale group-hover:grayscale-0 transition-all duration-700 shadow-2xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: CONTACT -->
+        <footer id="contact"
+            class="snap-start h-screen w-full flex flex-col items-center justify-center px-8 text-center">
+            <div class="max-w-4xl mx-auto w-full">
+                <div class="flex items-center justify-center space-x-8 mb-16">
+                    <div class="h-px flex-1 bg-[#EAB308]"></div>
+                    <h2
+                        class="text-4xl font-bold font-['Playfair_Display'] whitespace-nowrap uppercase tracking-widest">Contact
+                        Me</h2>
+                    <div class="h-px flex-1 bg-[#EAB308]"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+                    <div
+                        class="bg-[#3A3B45] p-6 rounded-xl hover:bg-[#454652] transition-colors group cursor-pointer border border-transparent hover:border-[#EAB308]/30">
+                        <i
+                            class="fa-solid fa-envelope text-2xl mb-3 text-[#EAB308] group-hover:scale-110 transition-transform"></i>
+                        <p
+                            class="text-[#EAB308] text-sm font-medium">f.sadam319@gmail.com</p>
+                    </div>
+                    <div
+                        class="bg-[#3A3B45] p-6 rounded-xl hover:bg-[#454652] transition-colors group cursor-pointer border border-transparent hover:border-[#EAB308]/30">
+                        <i
+                            class="fa-solid fa-phone-flip text-2xl mb-3 text-[#EAB308] group-hover:scale-110 transition-transform"></i>
+                        <p class="text-[#EAB308] text-sm font-medium">(302)
+                            852-2319</p>
+                    </div>
+                    <div
+                        class="bg-[#3A3B45] p-6 rounded-xl hover:bg-[#454652] transition-colors group cursor-pointer border border-transparent hover:border-[#EAB308]/30">
+                        <i
+                            class="fa-solid fa-location-dot text-2xl mb-3 text-[#EAB308] group-hover:scale-110 transition-transform"></i>
+                        <p class="text-[#EAB308] text-sm font-medium">Swat,
+                            Pakistan</p>
+                    </div>
+                </div>
+
+                <!-- Footer Socials (Synced with Hero) -->
+                <div class="flex justify-center space-x-10 mb-12">
+                    <a href="#"
+                        class="text-gray-400 hover:text-[#EAB308] transition hover:scale-125 text-3xl"><i
+                            class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"
+                        class="text-gray-400 hover:text-[#EAB308] transition hover:scale-125 text-3xl"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"
+                        class="text-gray-400 hover:text-[#EAB308] transition hover:scale-125 text-3xl"><i
+                            class="fa-brands fa-github"></i></a>
+                </div>
+
+                <p
+                    class="font-['Playfair_Display'] text-4xl italic text-[#EAB308]/40 animate-pulse">"Thanks for Scrolling"</p>
+            </div>
+        </footer>
+
+    </body>
+</html>
